@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5a832ca10d165b4060f65ea8d137900e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5a832ca10d165b4060f65ea8d137900e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5a832ca10d165b4060f65ea8d137900e = L.map(
+                "map_5a832ca10d165b4060f65ea8d137900e",
+                {
+                    center: [25.0, 110.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 3.5,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+            L.control.scale().addTo(map_5a832ca10d165b4060f65ea8d137900e);
+
+            
+
+        
+    
+            var tile_layer_bee4a66d635e6b66e288febc083e58d2 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var marker_a269ad506d97fa35408bbd794e21a0cf = L.marker(
+                [31.2304, 121.4737],
+                {}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var div_icon_31e3e0958d027df207249433ffed3a82 = L.divIcon({"className": "empty", "html": "\n            \u003cdiv style=\"\n                display: inline-block;\n                font-size: 12px;\n                color: white;\n                background: #1E3A8A;\n                border-radius: 50%;\n                text-align: center;\n                width: 30px;\n                height: 30px;\n                line-height: 30px;\n                border: 2px solid white;\n                box-shadow: 0 0 3px rgba(0,0,0,0.5);\n            \"\u003e1\u003c/div\u003e"});
+            marker_a269ad506d97fa35408bbd794e21a0cf.setIcon(div_icon_31e3e0958d027df207249433ffed3a82);
+        
+    
+        var popup_e72e3affe12f6f3aabad33151b40a18b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3f33eb0be6c8396bf1456d82670440b9 = $(`<div id="html_3f33eb0be6c8396bf1456d82670440b9" style="width: 100.0%; height: 100.0%;"><b>1. Szanghaj (Shanghai)</b><br>Chiny<br>Wolumen: 49.16 mln TEU</div>`)[0];
+            popup_e72e3affe12f6f3aabad33151b40a18b.setContent(html_3f33eb0be6c8396bf1456d82670440b9);
+        
+
+        marker_a269ad506d97fa35408bbd794e21a0cf.bindPopup(popup_e72e3affe12f6f3aabad33151b40a18b)
+        ;
+
+        
+    
+    
+            marker_a269ad506d97fa35408bbd794e21a0cf.bindTooltip(
+                `<div>
+                     1. Szanghaj (Shanghai) — 49.16 mln TEU
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7194869448380429e9b1b0122e46d682 = L.marker(
+                [1.3521, 103.8198],
+                {}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var div_icon_50fc5a4a0f3aa0a059241a445937b442 = L.divIcon({"className": "empty", "html": "\n            \u003cdiv style=\"\n                display: inline-block;\n                font-size: 12px;\n                color: white;\n                background: #1E3A8A;\n                border-radius: 50%;\n                text-align: center;\n                width: 30px;\n                height: 30px;\n                line-height: 30px;\n                border: 2px solid white;\n                box-shadow: 0 0 3px rgba(0,0,0,0.5);\n            \"\u003e2\u003c/div\u003e"});
+            marker_7194869448380429e9b1b0122e46d682.setIcon(div_icon_50fc5a4a0f3aa0a059241a445937b442);
+        
+    
+        var popup_a43d4dd3b3ea1f2e872ac2b4ff76b478 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_00b405cd84bd6f42f24942f5fe645686 = $(`<div id="html_00b405cd84bd6f42f24942f5fe645686" style="width: 100.0%; height: 100.0%;"><b>2. Singapur</b><br>Singapur<br>Wolumen: 39.01 mln TEU</div>`)[0];
+            popup_a43d4dd3b3ea1f2e872ac2b4ff76b478.setContent(html_00b405cd84bd6f42f24942f5fe645686);
+        
+
+        marker_7194869448380429e9b1b0122e46d682.bindPopup(popup_a43d4dd3b3ea1f2e872ac2b4ff76b478)
+        ;
+
+        
+    
+    
+            marker_7194869448380429e9b1b0122e46d682.bindTooltip(
+                `<div>
+                     2. Singapur — 39.01 mln TEU
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dbad441d3a85888546abf8d4b2172e0d = L.marker(
+                [29.8683, 121.544],
+                {}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var div_icon_9ed0eac93372655f8cdc667b42d32ce3 = L.divIcon({"className": "empty", "html": "\n            \u003cdiv style=\"\n                display: inline-block;\n                font-size: 12px;\n                color: white;\n                background: #1E3A8A;\n                border-radius: 50%;\n                text-align: center;\n                width: 30px;\n                height: 30px;\n                line-height: 30px;\n                border: 2px solid white;\n                box-shadow: 0 0 3px rgba(0,0,0,0.5);\n            \"\u003e3\u003c/div\u003e"});
+            marker_dbad441d3a85888546abf8d4b2172e0d.setIcon(div_icon_9ed0eac93372655f8cdc667b42d32ce3);
+        
+    
+        var popup_92ed661cc73848f44e8730164c9f155e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_773c7ea702ebe6b0a7403da9516d0d94 = $(`<div id="html_773c7ea702ebe6b0a7403da9516d0d94" style="width: 100.0%; height: 100.0%;"><b>3. Ningbo‑Zhoushan</b><br>Chiny<br>Wolumen: 35.3 mln TEU</div>`)[0];
+            popup_92ed661cc73848f44e8730164c9f155e.setContent(html_773c7ea702ebe6b0a7403da9516d0d94);
+        
+
+        marker_dbad441d3a85888546abf8d4b2172e0d.bindPopup(popup_92ed661cc73848f44e8730164c9f155e)
+        ;
+
+        
+    
+    
+            marker_dbad441d3a85888546abf8d4b2172e0d.bindTooltip(
+                `<div>
+                     3. Ningbo‑Zhoushan — 35.3 mln TEU
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_beb22eb7e871ebebfe9f32e21e007937 = L.marker(
+                [22.5431, 114.0579],
+                {}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var div_icon_4a975da1b09dbfa470a26a468a33f357 = L.divIcon({"className": "empty", "html": "\n            \u003cdiv style=\"\n                display: inline-block;\n                font-size: 12px;\n                color: white;\n                background: #1E3A8A;\n                border-radius: 50%;\n                text-align: center;\n                width: 30px;\n                height: 30px;\n                line-height: 30px;\n                border: 2px solid white;\n                box-shadow: 0 0 3px rgba(0,0,0,0.5);\n            \"\u003e4\u003c/div\u003e"});
+            marker_beb22eb7e871ebebfe9f32e21e007937.setIcon(div_icon_4a975da1b09dbfa470a26a468a33f357);
+        
+    
+        var popup_6d5ffce3c195b59b826c6c4b925b77df = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b5b985cb47c7763f7d02f70376b4efb0 = $(`<div id="html_b5b985cb47c7763f7d02f70376b4efb0" style="width: 100.0%; height: 100.0%;"><b>4. Shenzhen</b><br>Chiny<br>Wolumen: 29.88 mln TEU</div>`)[0];
+            popup_6d5ffce3c195b59b826c6c4b925b77df.setContent(html_b5b985cb47c7763f7d02f70376b4efb0);
+        
+
+        marker_beb22eb7e871ebebfe9f32e21e007937.bindPopup(popup_6d5ffce3c195b59b826c6c4b925b77df)
+        ;
+
+        
+    
+    
+            marker_beb22eb7e871ebebfe9f32e21e007937.bindTooltip(
+                `<div>
+                     4. Shenzhen — 29.88 mln TEU
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_65a1628ab0a5e911e067035fb769b41f = L.marker(
+                [23.1291, 113.2644],
+                {}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var div_icon_5d2a14e38bd73a4580c3951f1f0c3e02 = L.divIcon({"className": "empty", "html": "\n            \u003cdiv style=\"\n                display: inline-block;\n                font-size: 12px;\n                color: white;\n                background: #1E3A8A;\n                border-radius: 50%;\n                text-align: center;\n                width: 30px;\n                height: 30px;\n                line-height: 30px;\n                border: 2px solid white;\n                box-shadow: 0 0 3px rgba(0,0,0,0.5);\n            \"\u003e5\u003c/div\u003e"});
+            marker_65a1628ab0a5e911e067035fb769b41f.setIcon(div_icon_5d2a14e38bd73a4580c3951f1f0c3e02);
+        
+    
+        var popup_53aeb40e08e17da95ca93ec4d65b19b5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2158903f2be4001980f3fdde0c01e328 = $(`<div id="html_2158903f2be4001980f3fdde0c01e328" style="width: 100.0%; height: 100.0%;"><b>5. Guangzhou</b><br>Chiny<br>Wolumen: 25.41 mln TEU</div>`)[0];
+            popup_53aeb40e08e17da95ca93ec4d65b19b5.setContent(html_2158903f2be4001980f3fdde0c01e328);
+        
+
+        marker_65a1628ab0a5e911e067035fb769b41f.bindPopup(popup_53aeb40e08e17da95ca93ec4d65b19b5)
+        ;
+
+        
+    
+    
+            marker_65a1628ab0a5e911e067035fb769b41f.bindTooltip(
+                `<div>
+                     5. Guangzhou — 25.41 mln TEU
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b883736ecbb7cd02a9d7e34ad0bdb1ba = L.marker(
+                [36.0671, 120.3826],
+                {}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var div_icon_4537ca745e04df7d8dec635f9f243302 = L.divIcon({"className": "empty", "html": "\n            \u003cdiv style=\"\n                display: inline-block;\n                font-size: 12px;\n                color: white;\n                background: #1E3A8A;\n                border-radius: 50%;\n                text-align: center;\n                width: 30px;\n                height: 30px;\n                line-height: 30px;\n                border: 2px solid white;\n                box-shadow: 0 0 3px rgba(0,0,0,0.5);\n            \"\u003e6\u003c/div\u003e"});
+            marker_b883736ecbb7cd02a9d7e34ad0bdb1ba.setIcon(div_icon_4537ca745e04df7d8dec635f9f243302);
+        
+    
+        var popup_e8bddb1c03d528968cc444d427554912 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_af6515946d44d79504767521613744ff = $(`<div id="html_af6515946d44d79504767521613744ff" style="width: 100.0%; height: 100.0%;"><b>6. Qingdao</b><br>Chiny<br>Wolumen: 28.77 mln TEU</div>`)[0];
+            popup_e8bddb1c03d528968cc444d427554912.setContent(html_af6515946d44d79504767521613744ff);
+        
+
+        marker_b883736ecbb7cd02a9d7e34ad0bdb1ba.bindPopup(popup_e8bddb1c03d528968cc444d427554912)
+        ;
+
+        
+    
+    
+            marker_b883736ecbb7cd02a9d7e34ad0bdb1ba.bindTooltip(
+                `<div>
+                     6. Qingdao — 28.77 mln TEU
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_457f3087bd8d89d4ce3be711da0c6702 = L.marker(
+                [35.1796, 129.0756],
+                {}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var div_icon_e7b88bdd039d8234aae404a572288a39 = L.divIcon({"className": "empty", "html": "\n            \u003cdiv style=\"\n                display: inline-block;\n                font-size: 12px;\n                color: white;\n                background: #1E3A8A;\n                border-radius: 50%;\n                text-align: center;\n                width: 30px;\n                height: 30px;\n                line-height: 30px;\n                border: 2px solid white;\n                box-shadow: 0 0 3px rgba(0,0,0,0.5);\n            \"\u003e7\u003c/div\u003e"});
+            marker_457f3087bd8d89d4ce3be711da0c6702.setIcon(div_icon_e7b88bdd039d8234aae404a572288a39);
+        
+    
+        var popup_7ada65d327e096a5dd9fa113992d5b75 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_690cde79a9fe5963073ef1ff99acbd10 = $(`<div id="html_690cde79a9fe5963073ef1ff99acbd10" style="width: 100.0%; height: 100.0%;"><b>7. Busan</b><br>Korea Południowa<br>Wolumen: 23.04 mln TEU</div>`)[0];
+            popup_7ada65d327e096a5dd9fa113992d5b75.setContent(html_690cde79a9fe5963073ef1ff99acbd10);
+        
+
+        marker_457f3087bd8d89d4ce3be711da0c6702.bindPopup(popup_7ada65d327e096a5dd9fa113992d5b75)
+        ;
+
+        
+    
+    
+            marker_457f3087bd8d89d4ce3be711da0c6702.bindTooltip(
+                `<div>
+                     7. Busan — 23.04 mln TEU
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3763585d9c2bc5ba9692968dcceeb383 = L.marker(
+                [39.3434, 117.3616],
+                {}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var div_icon_2660244ffa20c2e43a3312539810e1dc = L.divIcon({"className": "empty", "html": "\n            \u003cdiv style=\"\n                display: inline-block;\n                font-size: 12px;\n                color: white;\n                background: #1E3A8A;\n                border-radius: 50%;\n                text-align: center;\n                width: 30px;\n                height: 30px;\n                line-height: 30px;\n                border: 2px solid white;\n                box-shadow: 0 0 3px rgba(0,0,0,0.5);\n            \"\u003e8\u003c/div\u003e"});
+            marker_3763585d9c2bc5ba9692968dcceeb383.setIcon(div_icon_2660244ffa20c2e43a3312539810e1dc);
+        
+    
+        var popup_12eafcb391854972f12768b087362d92 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_dd99914e39526175320b38abb9c1bf87 = $(`<div id="html_dd99914e39526175320b38abb9c1bf87" style="width: 100.0%; height: 100.0%;"><b>8. Tianjin</b><br>Chiny<br>Wolumen: 22.19 mln TEU</div>`)[0];
+            popup_12eafcb391854972f12768b087362d92.setContent(html_dd99914e39526175320b38abb9c1bf87);
+        
+
+        marker_3763585d9c2bc5ba9692968dcceeb383.bindPopup(popup_12eafcb391854972f12768b087362d92)
+        ;
+
+        
+    
+    
+            marker_3763585d9c2bc5ba9692968dcceeb383.bindTooltip(
+                `<div>
+                     8. Tianjin — 22.19 mln TEU
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d26f9a24b616b1be5cc50c2ca592a301 = L.marker(
+                [22.3193, 114.1694],
+                {}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var div_icon_8025df5dc78b79085905a810d800935b = L.divIcon({"className": "empty", "html": "\n            \u003cdiv style=\"\n                display: inline-block;\n                font-size: 12px;\n                color: white;\n                background: #1E3A8A;\n                border-radius: 50%;\n                text-align: center;\n                width: 30px;\n                height: 30px;\n                line-height: 30px;\n                border: 2px solid white;\n                box-shadow: 0 0 3px rgba(0,0,0,0.5);\n            \"\u003e9\u003c/div\u003e"});
+            marker_d26f9a24b616b1be5cc50c2ca592a301.setIcon(div_icon_8025df5dc78b79085905a810d800935b);
+        
+    
+        var popup_7ae73aadc67047033321b5535681afdc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_137bf7cd0454b47a2638ad60a72b9a1e = $(`<div id="html_137bf7cd0454b47a2638ad60a72b9a1e" style="width: 100.0%; height: 100.0%;"><b>9. Hongkong</b><br>Chiny<br>Wolumen: 14.4 mln TEU</div>`)[0];
+            popup_7ae73aadc67047033321b5535681afdc.setContent(html_137bf7cd0454b47a2638ad60a72b9a1e);
+        
+
+        marker_d26f9a24b616b1be5cc50c2ca592a301.bindPopup(popup_7ae73aadc67047033321b5535681afdc)
+        ;
+
+        
+    
+    
+            marker_d26f9a24b616b1be5cc50c2ca592a301.bindTooltip(
+                `<div>
+                     9. Hongkong — 14.4 mln TEU
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2ef48f838fedea6bb92bc44caffdcb28 = L.marker(
+                [51.95, 4.14],
+                {}
+            ).addTo(map_5a832ca10d165b4060f65ea8d137900e);
+        
+    
+            var div_icon_d7802a260f6b02232ffbe5cbaa07c614 = L.divIcon({"className": "empty", "html": "\n            \u003cdiv style=\"\n                display: inline-block;\n                font-size: 12px;\n                color: white;\n                background: #1E3A8A;\n                border-radius: 50%;\n                text-align: center;\n                width: 30px;\n                height: 30px;\n                line-height: 30px;\n                border: 2px solid white;\n                box-shadow: 0 0 3px rgba(0,0,0,0.5);\n            \"\u003e10\u003c/div\u003e"});
+            marker_2ef48f838fedea6bb92bc44caffdcb28.setIcon(div_icon_d7802a260f6b02232ffbe5cbaa07c614);
+        
+    
+        var popup_47e56d2fd6d1706f5942d64562b077c1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_871d33c5dcb0c31a370fd06f2b38c451 = $(`<div id="html_871d33c5dcb0c31a370fd06f2b38c451" style="width: 100.0%; height: 100.0%;"><b>10. Rotterdam</b><br>Holandia<br>Wolumen: 13.45 mln TEU</div>`)[0];
+            popup_47e56d2fd6d1706f5942d64562b077c1.setContent(html_871d33c5dcb0c31a370fd06f2b38c451);
+        
+
+        marker_2ef48f838fedea6bb92bc44caffdcb28.bindPopup(popup_47e56d2fd6d1706f5942d64562b077c1)
+        ;
+
+        
+    
+    
+            marker_2ef48f838fedea6bb92bc44caffdcb28.bindTooltip(
+                `<div>
+                     10. Rotterdam — 13.45 mln TEU
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
